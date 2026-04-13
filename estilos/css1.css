@@ -1,0 +1,126 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    background-color: #f4f7fb;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #24324a;
+}
+
+/* HEADER */
+header{
+    background-color: #4a90e2;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+/* TITULO */
+h1{
+    color: white;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+/* SUBTITULOS */
+h2{
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #2f5f98;
+}
+
+/* MENU */
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* BOTONES DEL MENU */
+nav ul li{
+    background-color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+/* LINKS */
+nav a{
+    text-decoration: none;
+    color: #2f5f98;
+    font-weight: bold;
+}
+
+/* CONTENIDO PRINCIPAL */
+main{
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px 20px;
+    text-align: center;
+    background-color: white;
+    border-radius: 12px;
+}
+
+/* PARRAFOS */
+p{
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+/* LISTAS */
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+/* INTERESES */
+main ul li{
+    background-color: #e8f0fb;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 8px;
+    width: 80%;
+    color: #2f5f98;
+    font-weight: bold;
+}
+
+/* IMAGEN */
+img{
+    width: 250px;
+    max-width: 100%;
+    border-radius: 10px;
+    border: 3px solid #4a90e2;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer{
+    background-color: #4a90e2;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    margin-top: 40px;
+}
+
+/* NOMBRE */
+.nombre{
+    font-weight: bold;
+    color: #4a90e2;
+}
+
+/* BOTON FALSO DEL MAIL */
+.boton-falso{
+    display: inline-block;
+    background-color: #4a90e2;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
